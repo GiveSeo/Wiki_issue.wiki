@@ -11,3 +11,6 @@
 - [변수](변수)
 - [함수](함수)
 - [기타](기타)
+
+- [PDF 다운로드 (Raw)](https://raw.githubusercontent.com/GiveSeo/Wiki_drag_and_drop/master/Wiki_ALL.pdf)
+- [GitHub에서 보기](https://github.com/GiveSeo/Wiki_drag_and_drop/blob/master/Wiki_ALL.pdf)
